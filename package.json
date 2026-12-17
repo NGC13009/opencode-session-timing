@@ -2,8 +2,16 @@
   "name": "opencode-session-timing",
   "version": "0.1.0",
   "description": "OpenCode TUI plugin that shows total model and tool execution time for the current session in the prompt footer.",
-  "license": "MIT",
-  "author": "NGC13009",
+  "license": "GPL-3.0-only",
+  "author": "NGC13009 (https://github.com/NGC13009)",
+  "homepage": "https://github.com/NGC13009/opencode-session-timing#readme",
+  "bugs": {
+    "url": "https://github.com/NGC13009/opencode-session-timing/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NGC13009/opencode-session-timing.git"
+  },
   "type": "module",
   "exports": {
     "./tui": "./src/tui.tsx"

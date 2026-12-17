@@ -1,5 +1,10 @@
 # opencode-session-timing
 
+[![GitHub](https://img.shields.io/badge/GitHub-NGC13009%2Fopencode--session--timing-181717?logo=github)](https://github.com/NGC13009/opencode-session-timing)
+[![npm](https://img.shields.io/npm/v/opencode-session-timing?logo=npm&label=npm)](https://www.npmjs.com/package/opencode-session-timing)
+[![tag](https://img.shields.io/github/v/tag/NGC13009/opencode-session-timing?label=tag&logo=github)](https://github.com/NGC13009/opencode-session-timing/releases)
+[![license](https://img.shields.io/badge/license-GPL--3.0--only-green)](./LICENSE)
+
 English | [简体中文](./README.zh-CN.md)
 
 OpenCode TUI plugin that shows the total model and tool execution time for the current session in the prompt footer, to the left of the model context usage:
@@ -60,4 +65,6 @@ bun run typecheck
 
 ## License
 
-GPLv3
+[GPLv3](./LICENSE)
+
+[NGC13009](https://github.com/NGC13009)
